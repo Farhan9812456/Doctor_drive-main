@@ -153,7 +153,7 @@ class _AddVehicleScreenState extends ConsumerState<AddVehicleScreen> {
                 ),
               const SizedBox(height: 24),
               DropdownButtonFormField<String>(
-                value: _selectedModel,
+                initialValue: _selectedModel,
                 decoration: InputDecoration(
                   labelText: 'Model',
                   hintText: 'Select a model',
